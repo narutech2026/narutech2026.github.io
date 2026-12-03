@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>뷰 생성 설정</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#0066cc;text-decoration:none}a:hover{color:#004f9e}
+.step{border:1px solid #e0e0e0;border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;background:#fff}
+.stephead{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600}
+.num{width:22px;height:22px;border-radius:9999px;background:#1d1d1f;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;flex:none}
+.sel{height:34px;box-sizing:border-box;border:1px solid #d2d2d7;border-radius:8px;padding:0 10px;font-size:13px;display:flex;align-items:center;gap:6px;background:#fff;color:#1d1d1f}
+.lab{font-size:12px;color:#6e6e73}
+.tag{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:5px;font-size:12px;background:#f0f0f0}
+.tag b{font-weight:600;color:#6e6e73}
+th,td{border-bottom:1px solid #e0e0e0;padding:0 12px;height:38px;text-align:left;white-space:nowrap;font-size:13px}
+th{font-size:12px;font-weight:600;color:#6e6e73;background:#f5f5f7}
+.r{text-align:right}
+</style>
+</head>
+<body>
+<div style="width:100%;min-height:900px;display:flex;flex-direction:column;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;color:#1d1d1f;background:#f5f5f7">
+
+  <header style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:12px 24px;border-bottom:1px solid #e0e0e0;background:#fff">
+    <div style="flex:1;min-width:220px">
+      <div style="font-size:12px;color:#6e6e73">경영지원팀 / 급여 현황 / 뷰 생성</div>
+      <div style="font-size:17px;font-weight:600;margin-top:2px">부서별 월 지급액</div>
+    </div>
+    <span style="font-size:12px;color:#6e6e73">읽기 전용 보기 · 원본 DB는 바뀌지 않아요</span>
+    <button type="button" style="height:32px;padding:0 14px;border:1px solid #e0e0e0;border-radius:8px;background:#fff;font:inherit;font-size:13px">취소</button>
+    <button type="button" style="height:32px;padding:0 16px;border:0;border-radius:8px;background:#0066cc;color:#fff;font:inherit;font-size:13px;font-weight:600">저장</button>
+  </header>
+
+  <div style="display:flex;flex-wrap:wrap;flex:1">
+    <aside aria-label="뷰 설정" style="flex:1 1 400px;max-width:460px;box-sizing:border-box;padding:20px;display:flex;flex-direction:column;gap:12px;border-right:1px solid #e0e0e0">
+
+      <section class="step">
+        <div class="stephead"><span class="num">1</span>기준 DB</div>
+        <div class="sel">연봉 <span style="color:#6e6e73">· 경영지원팀 · 20행</span><span style="margin-left:auto;color:#6e6e73">⌄</span></div>
+        <div class="lab">결과의 행은 기준 DB에서 시작해요.</div>
+      </section>
+
+      <section class="step">
+        <div class="stephead"><span class="num">2</span>연결할 DB</div>
+        <div class="sel">인사정보 <span style="color:#6e6e73">· 경영지원팀 · 20행</span><span style="margin-left:auto;color:#6e6e73">⌄</span></div>
+        <div class="lab">연결 기준 (값이 같은 행끼리 이어 붙여요)</div>
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+          <div class="sel" style="flex:1;min-width:120px"><span class="tag"><b>연봉</b>사번</span></div>
+          <span style="font-size:15px;color:#6e6e73">=</span>
+          <div class="sel" style="flex:1;min-width:120px"><span class="tag"><b>인사정보</b>사번</span></div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:6px;font-size:13px">
+          <label style="display:flex;gap:8px;align-items:center"><input type="radio" name="jt" checked style="accent-color:#0066cc">연봉 행 모두 유지 <span style="color:#6e6e73">(짝이 없으면 빈칸)</span></label>
+          <label style="display:flex;gap:8px;align-items:center"><input type="radio" name="jt" style="accent-color:#0066cc">양쪽 모두 있는 행만</label>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;font-size:12px;color:#1d6b33;background:#e5f4e8;border-radius:8px;padding:8px 10px">✓ 중복 없음 · 20행 모두 연결됨</div>
+        <button type="button" style="align-self:flex-start;border:0;background:transparent;font:inherit;font-size:13px;color:#0066cc;padding:0">+ DB 추가 <span style="color:#6e6e73">(최대 3개)</span></button>
+      </section>
+
+      <section class="step">
+        <div class="stephead"><span class="num">3</span>열 선택</div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px">
+          <span class="tag"><b>인사정보</b>부서</span>
+          <span class="tag"><b>인사정보</b>이름</span>
+          <span class="tag"><b>연봉</b>기본급</span>
+          <span class="tag"><b>연봉</b>식대</span>
+          <span class="tag" style="background:transparent;border:1px dashed #d2d2d7;color:#6e6e73">+ 열</span>
+        </div>
+        <div class="lab">계산 열</div>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:13px;border:1px solid #d2d2d7;border-radius:8px;padding:6px 10px">
+          <strong style="font-weight:600">월 지급액</strong><span style="color:#6e6e73">=</span><span class="tag"><b>연봉</b>기본급</span><span>+</span><span class="tag"><b>연봉</b>식대</span>
+        </div>
+      </section>
+
+      <section class="step">
+        <div class="stephead"><span class="num">4</span>묶어서 집계 <span style="font-weight:400;font-size:12px;color:#6e6e73">(선택)</span></div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:13px"><span class="lab" style="width:56px">그룹 기준</span><div class="sel" style="flex:1"><span class="tag"><b>인사정보</b>부서</span></div></div>
+        <div style="display:flex;align-items:center;gap:8px;font-size:13px"><span class="lab" style="width:56px">집계</span>
+          <div style="display:flex;flex-wrap:wrap;gap:6px;flex:1"><span class="tag">월 지급액 · 합계</span><span class="tag">기본급 · 합계</span><span class="tag">식대 · 합계</span><span class="tag">행 · 개수 → 인원</span></div>
+        </div>
+      </section>
+    </aside>
+
+    <main style="flex:999 1 520px;min-width:0;padding:20px 28px;display:flex;flex-direction:column;gap:14px">
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <h2 style="margin:0;font-size:17px;font-weight:600;flex:1">미리보기</h2>
+        <span style="font-size:12px;color:#6e6e73">예시 데이터 · 단위 만 원</span>
+        <div role="tablist" aria-label="표시 방식" style="display:flex;gap:4px;background:#e8e8ed;border-radius:9999px;padding:3px">
+          <button type="button" role="tab" aria-selected="true" style="height:28px;padding:0 14px;border:0;border-radius:9999px;background:#fff;font:inherit;font-size:13px;font-weight:600">표</button>
+          <button type="button" role="tab" style="height:28px;padding:0 14px;border:0;border-radius:9999px;background:transparent;font:inherit;font-size:13px">막대 차트</button>
+        </div>
+      </div>
+
+      <div style="background:#fff;border:1px solid #e0e0e0;border-radius:12px;overflow-x:auto">
+        <table style="border-collapse:collapse;width:100%;min-width:560px">
+          <thead><tr><th>부서</th><th class="r">인원</th><th class="r">기본급 합계</th><th class="r">식대 합계</th><th class="r" style="color:#0066cc">월 지급액 합계</th></tr></thead>
+          <tbody>
+            <tr><td style="font-weight:600">영업</td><td class="r">7</td><td class="r">2,450</td><td class="r">140</td><td class="r" style="font-weight:600">2,590</td></tr>
+            <tr><td style="font-weight:600">개발</td><td class="r">6</td><td class="r">2,580</td><td class="r">120</td><td class="r" style="font-weight:600">2,700</td></tr>
+            <tr><td style="font-weight:600">경영지원</td><td class="r">4</td><td class="r">1,320</td><td class="r">80</td><td class="r" style="font-weight:600">1,400</td></tr>
+            <tr><td style="font-weight:600">디자인</td><td class="r">3</td><td class="r">1,020</td><td class="r">60</td><td class="r" style="font-weight:600">1,080</td></tr>
+          </tbody>
+          <tfoot><tr style="background:#fafafc"><td style="font-weight:600">합계</td><td class="r">20</td><td class="r">7,370</td><td class="r">400</td><td class="r" style="font-weight:600">7,770</td></tr></tfoot>
+        </table>
+      </div>
+
+      <div style="background:#fff;border:1px solid #e0e0e0;border-radius:12px;padding:16px 18px">
+        <div style="font-size:13px;font-weight:600;margin-bottom:10px">이렇게 만들어져요</div>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:13px">
+          <div style="border:1px solid #e0e0e0;border-radius:8px;padding:8px 10px;background:#f5f5f7"><div style="font-weight:600">연봉</div><div style="color:#6e6e73;font-size:12px">사번 · 기본급 · 식대</div></div>
+          <span style="color:#6e6e73">＋</span>
+          <div style="border:1px solid #e0e0e0;border-radius:8px;padding:8px 10px;background:#f5f5f7"><div style="font-weight:600">인사정보</div><div style="color:#6e6e73;font-size:12px">사번 · 이름 · 부서</div></div>
+          <span style="color:#6e6e73">사번으로 연결 →</span>
+          <div style="border:1px solid #b7cfe9;border-radius:8px;padding:8px 10px;background:#e3edf8"><div style="font-weight:600">20행</div><div style="color:#424245;font-size:12px">이름 · 부서 · 기본급 · 식대 · 월 지급액</div></div>
+          <span style="color:#6e6e73">부서로 묶기 →</span>
+          <div style="border:1px solid #0066cc;border-radius:8px;padding:8px 10px;background:#fff"><div style="font-weight:600;color:#0066cc">4행</div><div style="color:#424245;font-size:12px">부서별 합계</div></div>
+        </div>
+      </div>
+
+      <p style="margin:0;font-size:12px;color:#6e6e73;line-height:1.6">두 DB 모두 제목 열 없이 사번만으로 연결돼요. 설정을 바꾸면 미리보기가 바로 바뀌고, 저장하면 이 페이지에 블록으로 들어가요.</p>
+    </main>
+  </div>
+</div>
+</body>
+</html>

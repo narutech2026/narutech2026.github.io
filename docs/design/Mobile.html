@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모바일 읽기 모드</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#0066cc;text-decoration:none}a:hover{color:#004f9e}
+.ib{width:44px;height:44px;border:0;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;color:#1d1d1f}
+</style>
+</head>
+<body>
+<div style="width:390px;height:844px;overflow:hidden;box-sizing:border-box;display:flex;flex-direction:column;background:#fff;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;color:#1d1d1f">
+  <header style="display:flex;align-items:center;gap:2px;padding:4px 6px;border-bottom:1px solid #e0e0e0;background:rgba(245,245,247,0.8)">
+    <button type="button" class="ib" aria-label="메뉴 열기"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+    <div style="flex:1;font-size:15px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">12월 1주차 주간 회의</div>
+    <button type="button" class="ib" aria-label="검색"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
+    <button type="button" class="ib" aria-label="알림 3개"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4z"></path><path d="M10 21h4"></path></svg></button>
+  </header>
+
+  <div role="status" style="display:flex;gap:10px;align-items:center;margin:12px 16px 0;padding:12px 14px;border-radius:12px;background:#f5f5f7">
+    <div style="width:28px;height:28px;flex:none;border-radius:9999px;background:#8e5bd0;color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center">서</div>
+    <div style="font-size:13px;line-height:1.4;flex:1"><strong style="font-weight:600">이서연 님이 편집 중이에요.</strong><br><span style="color:#6e6e73">읽기 모드로 열렸어요.</span></div>
+    <button type="button" disabled style="height:32px;padding:0 10px;border:1px solid #e0e0e0;border-radius:8px;background:#fff;font:inherit;font-size:12px;color:#6e6e73">편집 시작</button>
+  </div>
+
+  <main style="flex:1;padding:24px 20px 16px;overflow:hidden">
+    <h1 style="margin:0 0 6px;font-size:28px;font-weight:600;letter-spacing:-0.01em;line-height:1.25">12월 1주차 주간 회의</h1>
+    <div style="font-size:12px;color:#6e6e73;margin-bottom:24px">최근 수정 김민준 · 오후 9:12</div>
+    <h2 style="margin:0 0 8px;font-size:19px;font-weight:600">안건</h2>
+    <ul style="margin:0 0 20px;padding-left:20px;font-size:17px;line-height:1.55">
+      <li>연말 고객 감사 메일 발송 일정</li>
+      <li>신규 고객 3곳 계약 진행 상황</li>
+      <li>1월 워크숍 장소 후보</li>
+    </ul>
+    <h2 style="margin:0 0 8px;font-size:19px;font-weight:600">결정 사항</h2>
+    <p style="margin:0 0 20px;font-size:17px;line-height:1.55">감사 메일은 12월 15일에 보내고, 문구는 <a href="#" style="background:#e3edf8;padding:1px 6px;border-radius:5px">@이서연</a> 님이 초안을 작성해요.</p>
+    <h2 style="margin:0 0 8px;font-size:19px;font-weight:600">할 일</h2>
+    <div style="display:flex;flex-direction:column;gap:10px;font-size:16px">
+      <label style="display:flex;gap:10px;align-items:center"><input type="checkbox" checked disabled style="width:20px;height:20px;accent-color:#0066cc"><span style="color:#6e6e73;text-decoration:line-through">워크숍 장소 3곳 견적 받기</span></label>
+      <label style="display:flex;gap:10px;align-items:center"><input type="checkbox" disabled style="width:20px;height:20px;accent-color:#0066cc">감사 메일 문구 초안</label>
+    </div>
+  </main>
+
+  <nav aria-label="페이지 도구" style="display:flex;border-top:1px solid #e0e0e0;padding:4px 8px 20px;background:#fff">
+    <button type="button" style="flex:1;height:52px;border:0;background:transparent;font:inherit;font-size:13px;color:#1d1d1f;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg>댓글 2</button>
+    <button type="button" style="flex:1;height:52px;border:0;background:transparent;font:inherit;font-size:13px;color:#1d1d1f;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"></circle><path d="M12 8v4l3 2"></path></svg>수정 이력</button>
+    <button type="button" style="flex:1;height:52px;border:0;background:transparent;font:inherit;font-size:13px;color:#1d1d1f;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="6" cy="12" r="1"></circle><circle cx="12" cy="12" r="1"></circle><circle cx="18" cy="12" r="1"></circle></svg>더보기</button>
+  </nav>
+</div>
+</body>
+</html>

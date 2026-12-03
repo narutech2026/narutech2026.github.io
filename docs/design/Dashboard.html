@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>대시보드</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#0066cc;text-decoration:none}a:hover{color:#004f9e}
+.nav{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:8px;font-size:14px;color:#1d1d1f}
+.nav:hover{background:#e8e8ed}
+.box{border:1px solid #e0e0e0;border-radius:18px;padding:20px 22px;box-sizing:border-box}
+td{border-bottom:1px solid #f0f0f0;padding:10px 8px;font-size:14px}
+</style>
+</head>
+<body>
+<div style="width:100%;min-height:900px;display:flex;flex-wrap:wrap;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;color:#1d1d1f">
+
+<nav aria-label="사이드바" style="flex:1 1 260px;max-width:260px;min-width:220px;box-sizing:border-box;background:#f5f5f7;border-right:1px solid #e0e0e0;padding:16px 12px;display:flex;flex-direction:column;gap:4px">
+  <div style="display:flex;align-items:center;gap:10px;padding:6px 10px 12px"><div style="width:28px;height:28px;border-radius:8px;background:#1d1d1f;color:#fff;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center">N</div><div style="font-size:14px;font-weight:600">나루스페이스</div></div>
+  <a class="nav" href="#">홈</a>
+  <a class="nav" href="#">알림함</a>
+  <div style="font-size:12px;font-weight:600;color:#6e6e73;padding:16px 10px 4px">공용</div>
+  <a class="nav" href="#">회사 공지</a>
+  <a class="nav" href="Main.html">회의록</a>
+  <a class="nav" href="Table.html">할 일</a>
+  <a class="nav" href="#" aria-current="page" style="background:#e3edf8;color:#0066cc;font-weight:600">대시보드</a>
+  <div style="font-size:12px;font-weight:600;color:#6e6e73;padding:16px 10px 4px">영업팀</div>
+  <a class="nav" href="Board.html">고객정보</a>
+  <div style="font-size:12px;font-weight:600;color:#6e6e73;padding:16px 10px 4px">경영지원팀</div>
+  <a class="nav" href="#">인사정보</a>
+</nav>
+
+<div style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column">
+  <header style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:10px 24px;border-bottom:1px solid #e0e0e0;background:rgba(245,245,247,0.8)">
+    <div style="font-size:13px;color:#6e6e73;flex:1">공용 / <span style="color:#1d1d1f">대시보드</span></div>
+    <button type="button" style="height:32px;padding:0 16px;border:0;border-radius:8px;background:#0066cc;color:#fff;font:inherit;font-size:13px;font-weight:600">편집 시작</button>
+  </header>
+
+  <main style="padding:40px 40px 64px;display:flex;flex-direction:column;gap:20px">
+    <div><h1 style="margin:0 0 6px;font-size:34px;font-weight:600;letter-spacing:-0.01em">대시보드</h1><p style="margin:0;font-size:15px;color:#6e6e73">할 일과 고객정보 DB에서 자동으로 집계돼요.</p></div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px">
+      <div class="box"><div style="font-size:13px;color:#6e6e73">진행 중인 할 일</div><div style="font-size:40px;font-weight:600;letter-spacing:-0.02em;margin-top:6px">5<span style="font-size:17px;font-weight:400;color:#6e6e73"> 건</span></div></div>
+      <div class="box"><div style="font-size:13px;color:#6e6e73">이번 주 마감</div><div style="font-size:40px;font-weight:600;letter-spacing:-0.02em;margin-top:6px">2<span style="font-size:17px;font-weight:400;color:#6e6e73"> 건</span></div></div>
+      <div class="box"><div style="font-size:13px;color:#6e6e73">파이프라인 예상 금액</div><div style="font-size:40px;font-weight:600;letter-spacing:-0.02em;margin-top:6px">₩6,500<span style="font-size:17px;font-weight:400;color:#6e6e73"> 만</span></div></div>
+      <div class="box"><div style="font-size:13px;color:#6e6e73">이번 달 계약</div><div style="font-size:40px;font-weight:600;letter-spacing:-0.02em;margin-top:6px">₩3,000<span style="font-size:17px;font-weight:400;color:#6e6e73"> 만</span></div></div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px">
+      <section class="box" aria-label="단계별 예상 금액 막대 차트">
+        <h2 style="margin:0 0 4px;font-size:17px;font-weight:600">계약 단계가 금액이 가장 커요</h2>
+        <div style="font-size:12px;color:#6e6e73;margin-bottom:18px">고객정보 · 단계별 예상 금액 합계(만 원)</div>
+        <div style="display:flex;flex-direction:column;gap:12px;font-size:13px">
+          <div style="display:grid;grid-template-columns:48px 1fr 56px;align-items:center;gap:10px"><span>리드</span><div style="height:22px;width:40%;background:#b7cfe9;border-radius:5px"></div><span style="text-align:right">1,200</span></div>
+          <div style="display:grid;grid-template-columns:48px 1fr 56px;align-items:center;gap:10px"><span>상담</span><div style="height:22px;width:77%;background:#b7cfe9;border-radius:5px"></div><span style="text-align:right">2,300</span></div>
+          <div style="display:grid;grid-template-columns:48px 1fr 56px;align-items:center;gap:10px"><span style="font-weight:600">계약</span><div style="height:22px;width:100%;background:#0066cc;border-radius:5px"></div><span style="text-align:right;font-weight:600">3,000</span></div>
+          <div style="display:grid;grid-template-columns:48px 1fr 56px;align-items:center;gap:10px"><span>종료</span><div style="height:22px;width:0%;background:#b7cfe9;border-radius:5px"></div><span style="text-align:right">0</span></div>
+        </div>
+      </section>
+      <section class="box" aria-label="할 일 상태 원형 차트">
+        <h2 style="margin:0 0 4px;font-size:17px;font-weight:600">할 일 9건 중 4건 완료</h2>
+        <div style="font-size:12px;color:#6e6e73;margin-bottom:18px">할 일 · 상태별 개수</div>
+        <div style="display:flex;align-items:center;gap:28px;flex-wrap:wrap">
+          <div role="img" aria-label="완료 4, 할 일 3, 진행 중 2" style="width:140px;height:140px;border-radius:9999px;background:conic-gradient(#0066cc 0deg 160deg,#7fb2e5 160deg 280deg,#d2d2d7 280deg 360deg);display:flex;align-items:center;justify-content:center"><div style="width:88px;height:88px;border-radius:9999px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:600">44%</div></div>
+          <div style="display:flex;flex-direction:column;gap:8px;font-size:13px">
+            <div style="display:flex;align-items:center;gap:8px"><span style="width:10px;height:10px;border-radius:3px;background:#0066cc"></span>완료 4</div>
+            <div style="display:flex;align-items:center;gap:8px"><span style="width:10px;height:10px;border-radius:3px;background:#7fb2e5"></span>할 일 3</div>
+            <div style="display:flex;align-items:center;gap:8px"><span style="width:10px;height:10px;border-radius:3px;background:#d2d2d7"></span>진행 중 2</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="box" aria-label="이번 주 마감 할 일">
+      <div style="display:flex;align-items:center;margin-bottom:8px"><h2 style="margin:0;font-size:17px;font-weight:600;flex:1">이번 주 마감 할 일</h2><a href="Table.html" style="font-size:13px">할 일 DB 열기 ›</a></div>
+      <div style="overflow-x:auto"><table style="border-collapse:collapse;width:100%;min-width:520px">
+        <tbody>
+          <tr><td style="font-weight:600">계약서 검토 요청</td><td>박지훈</td><td>12월 9일</td><td style="color:#a1261d">높음</td></tr>
+          <tr><td style="font-weight:600">감사 메일 문구 초안</td><td>이서연</td><td>12월 12일</td><td style="color:#a1261d">높음</td></tr>
+        </tbody>
+      </table></div>
+    </section>
+  </main>
+</div>
+</div>
+</body>
+</html>

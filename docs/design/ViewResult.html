@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>뷰 생성 결과와 권한</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600&amp;display=swap">
+<style>
+body{margin:0;background:#f5f5f7}
+a{color:#0066cc;text-decoration:none}a:hover{color:#004f9e}
+.card{flex:1 1 560px;min-width:0;background:#fff;border:1px solid #e0e0e0;border-radius:18px;padding:24px 26px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px}
+th,td{border-bottom:1px solid #e0e0e0;padding:0 10px;height:36px;text-align:left;white-space:nowrap;font-size:13px}
+th{font-size:12px;font-weight:600;color:#6e6e73;background:#f5f5f7}
+.r{text-align:right}
+.na{color:#6e6e73;font-size:12px}
+.bar{display:grid;grid-template-columns:64px 1fr 52px;align-items:center;gap:10px;font-size:13px}
+</style>
+</head>
+<body>
+<div style="width:100%;min-height:900px;box-sizing:border-box;padding:32px;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;color:#1d1d1f;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+
+  <section class="card" aria-label="권한 있는 사람이 보는 화면">
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <span style="font-size:12px;font-weight:600;padding:3px 10px;border-radius:9999px;background:#e3edf8;color:#004f9e">김민준 · 관리자</span>
+      <span style="font-size:12px;color:#6e6e73">연봉 DB와 인사정보 DB를 모두 볼 수 있음</span>
+    </div>
+    <div style="font-size:12px;color:#6e6e73">경영지원팀 / 급여 현황</div>
+    <div style="display:flex;align-items:center;gap:8px">
+      <h2 style="margin:0;font-size:21px;font-weight:600;flex:1">부서별 월 지급액</h2>
+      <span style="font-size:11px;padding:2px 8px;border-radius:5px;background:#f0f0f0;color:#424245">뷰 · 읽기 전용</span>
+      <button type="button" style="height:28px;padding:0 10px;border:1px solid #e0e0e0;border-radius:8px;background:#fff;font:inherit;font-size:12px">설정</button>
+    </div>
+    <div style="font-size:12px;color:#6e6e73">연봉 + 인사정보 · 사번으로 연결 · 방금 갱신</div>
+
+    <div style="border:1px solid #e0e0e0;border-radius:12px;padding:16px">
+      <div style="font-size:15px;font-weight:600;margin-bottom:4px">개발팀 지급액이 가장 커요</div>
+      <div style="font-size:12px;color:#6e6e73;margin-bottom:14px">월 지급액 합계 (만 원)</div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div class="bar"><span style="font-weight:600">개발</span><div style="height:20px;width:100%;background:#0066cc;border-radius:5px"></div><span class="r" style="font-weight:600">2,700</span></div>
+        <div class="bar"><span>영업</span><div style="height:20px;width:96%;background:#b7cfe9;border-radius:5px"></div><span class="r">2,590</span></div>
+        <div class="bar"><span>경영지원</span><div style="height:20px;width:52%;background:#b7cfe9;border-radius:5px"></div><span class="r">1,400</span></div>
+        <div class="bar"><span>디자인</span><div style="height:20px;width:40%;background:#b7cfe9;border-radius:5px"></div><span class="r">1,080</span></div>
+      </div>
+    </div>
+
+    <div style="border:1px solid #e0e0e0;border-radius:12px;overflow-x:auto">
+      <table style="border-collapse:collapse;width:100%;min-width:440px">
+        <thead><tr><th>부서</th><th class="r">인원</th><th class="r">기본급</th><th class="r">식대</th><th class="r">월 지급액</th></tr></thead>
+        <tbody>
+          <tr><td>▸ 영업</td><td class="r">7</td><td class="r">2,450</td><td class="r">140</td><td class="r">2,590</td></tr>
+          <tr><td>▸ 개발</td><td class="r">6</td><td class="r">2,580</td><td class="r">120</td><td class="r">2,700</td></tr>
+          <tr><td>▸ 경영지원</td><td class="r">4</td><td class="r">1,320</td><td class="r">80</td><td class="r">1,400</td></tr>
+          <tr><td>▸ 디자인</td><td class="r">3</td><td class="r">1,020</td><td class="r">60</td><td class="r">1,080</td></tr>
+        </tbody>
+        <tfoot><tr style="background:#fafafc"><td style="font-weight:600">합계</td><td class="r">20</td><td class="r">7,370</td><td class="r">400</td><td class="r" style="font-weight:600">7,770</td></tr></tfoot>
+      </table>
+    </div>
+    <div style="font-size:12px;color:#6e6e73">▸ 를 누르면 그 부서에 속한 사람별 행이 펼쳐져요. 값을 고치려면 원본 DB에서 고쳐요.</div>
+  </section>
+
+  <section class="card" aria-label="권한 없는 사람이 보는 화면">
+    <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+      <span style="font-size:12px;font-weight:600;padding:3px 10px;border-radius:9999px;background:#f0f0f0;color:#424245">이서연 · 영업팀 멤버</span>
+      <span style="font-size:12px;color:#6e6e73">인사정보는 볼 수 있지만 연봉 DB 권한 없음</span>
+    </div>
+    <div style="font-size:12px;color:#6e6e73">공용 / 회사 현황 (이 페이지에 같은 뷰를 넣었을 때)</div>
+    <div style="display:flex;align-items:center;gap:8px">
+      <h2 style="margin:0;font-size:21px;font-weight:600;flex:1">부서별 월 지급액</h2>
+      <span style="font-size:11px;padding:2px 8px;border-radius:5px;background:#f0f0f0;color:#424245">뷰 · 읽기 전용</span>
+    </div>
+
+    <div role="note" style="display:flex;gap:10px;padding:12px 14px;border-radius:12px;background:#fdf3e1;font-size:13px;line-height:1.5;color:#5c3b00">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8a4b00" stroke-width="2" style="flex:none;margin-top:1px" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 018 0v3"></path></svg>
+      <span>이 뷰에 쓰인 DB 중 <strong style="font-weight:600">연봉</strong>을 볼 권한이 없어요. 해당 열은 "권한 없음"으로 표시되고 합계에서도 빠져요.</span>
+    </div>
+
+    <div style="border:1px solid #e0e0e0;border-radius:12px;overflow-x:auto">
+      <table style="border-collapse:collapse;width:100%;min-width:440px">
+        <thead><tr><th>부서</th><th class="r">인원</th><th class="r">기본급</th><th class="r">식대</th><th class="r">월 지급액</th></tr></thead>
+        <tbody>
+          <tr><td>▸ 영업</td><td class="r">7</td><td class="r na">권한 없음</td><td class="r na">권한 없음</td><td class="r na">권한 없음</td></tr>
+          <tr><td>▸ 개발</td><td class="r">6</td><td class="r na">권한 없음</td><td class="r na">권한 없음</td><td class="r na">권한 없음</td></tr>
+          <tr><td>▸ 경영지원</td><td class="r">4</td><td class="r na">권한 없음</td><td class="r na">권한 없음</td><td class="r na">권한 없음</td></tr>
+          <tr><td>▸ 디자인</td><td class="r">3</td><td class="r na">권한 없음</td><td class="r na">권한 없음</td><td class="r na">권한 없음</td></tr>
+        </tbody>
+        <tfoot><tr style="background:#fafafc"><td style="font-weight:600">합계</td><td class="r">20</td><td class="r na">—</td><td class="r na">—</td><td class="r na">—</td></tr></tfoot>
+      </table>
+    </div>
+
+    <div style="border:1px dashed #d2d2d7;border-radius:12px;padding:20px;text-align:center;font-size:13px;color:#6e6e73">막대 차트는 권한 없는 열을 기준으로 해서 표시하지 않아요.</div>
+
+    <div style="background:#f5f5f7;border-radius:12px;padding:14px 16px;font-size:13px;line-height:1.6">
+      <div style="font-weight:600;margin-bottom:4px">왜 이렇게 보이나요?</div>
+      뷰는 보는 사람의 권한으로 매번 새로 계산돼요. 뷰를 만든 사람이 관리자여도, 연봉 DB가 있는 경영지원팀 워크스페이스에 접근할 수 없는 사람에게는 금액이 보이지 않아요.
+    </div>
+  </section>
+</div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>고객정보 칸반 보기</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600&amp;display=swap">
+<style>
+body{margin:0;background:#ffffff}
+a{color:#0066cc;text-decoration:none}a:hover{color:#004f9e}
+.nav{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:8px;font-size:14px;color:#1d1d1f}
+.nav:hover{background:#e8e8ed}
+.card{background:#fff;border:1px solid #e0e0e0;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.chip{display:inline-block;padding:2px 8px;border-radius:5px;font-size:12px}
+</style>
+</head>
+<body>
+<div style="width:100%;min-height:900px;display:flex;flex-wrap:wrap;font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',system-ui,sans-serif;color:#1d1d1f">
+
+<nav aria-label="사이드바" style="flex:1 1 260px;max-width:260px;min-width:220px;box-sizing:border-box;background:#f5f5f7;border-right:1px solid #e0e0e0;padding:16px 12px;display:flex;flex-direction:column;gap:4px">
+  <div style="display:flex;align-items:center;gap:10px;padding:6px 10px 12px"><div style="width:28px;height:28px;border-radius:8px;background:#1d1d1f;color:#fff;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center">N</div><div style="font-size:14px;font-weight:600">나루스페이스</div></div>
+  <a class="nav" href="#">홈</a>
+  <a class="nav" href="#">알림함</a>
+  <div style="font-size:12px;font-weight:600;color:#6e6e73;padding:16px 10px 4px">공용</div>
+  <a class="nav" href="#">회사 공지</a>
+  <a class="nav" href="#">회의록</a>
+  <a class="nav" href="Table.html">할 일</a>
+  <a class="nav" href="Dashboard.html">대시보드</a>
+  <div style="font-size:12px;font-weight:600;color:#6e6e73;padding:16px 10px 4px">영업팀</div>
+  <a class="nav" href="#" aria-current="page" style="background:#e3edf8;color:#0066cc;font-weight:600">고객정보</a>
+  <div style="font-size:12px;font-weight:600;color:#6e6e73;padding:16px 10px 4px">경영지원팀</div>
+  <a class="nav" href="#">인사정보</a>
+</nav>
+
+<div style="flex:999 1 560px;min-width:0;display:flex;flex-direction:column">
+  <header style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:10px 24px;border-bottom:1px solid #e0e0e0;background:rgba(245,245,247,0.8)">
+    <div style="font-size:13px;color:#6e6e73;flex:1">영업팀 / <span style="color:#1d1d1f">고객정보</span></div>
+  </header>
+
+  <main style="padding:40px 40px 64px;min-width:0">
+    <h1 style="margin:0 0 24px;font-size:34px;font-weight:600;letter-spacing:-0.01em">고객정보</h1>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;border-bottom:1px solid #e0e0e0;padding-bottom:10px;margin-bottom:20px">
+      <div role="tablist" aria-label="보기" style="display:flex;gap:4px;flex:1">
+        <button type="button" role="tab" aria-selected="true" style="height:32px;padding:0 12px;border:0;border-radius:8px;background:#1d1d1f;color:#fff;font:inherit;font-size:13px;font-weight:600">단계별</button>
+        <button type="button" role="tab" style="height:32px;padding:0 12px;border:0;border-radius:8px;background:transparent;font:inherit;font-size:13px">전체 표</button>
+      </div>
+      <button type="button" style="height:32px;padding:0 12px;border:1px solid #e0e0e0;border-radius:8px;background:#fff;font:inherit;font-size:13px">그룹: 단계</button>
+      <button type="button" style="height:32px;padding:0 12px;border:1px solid #e0e0e0;border-radius:8px;background:#fff;font:inherit;font-size:13px">필터</button>
+      <button type="button" style="height:32px;padding:0 14px;border:0;border-radius:8px;background:#0066cc;color:#fff;font:inherit;font-size:13px;font-weight:600">새로 만들기</button>
+    </div>
+
+    <div style="display:flex;gap:16px;overflow-x:auto;padding-bottom:8px">
+      <section aria-label="리드" style="flex:0 0 260px;background:#f5f5f7;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;align-items:center;gap:8px;font-size:13px"><span class="chip" style="background:#f0f0f0;color:#424245;font-weight:600">리드</span><span style="color:#6e6e73">2</span><span style="flex:1"></span><span style="color:#6e6e73">₩12,000,000</span></div>
+        <div class="card"><div style="font-size:15px;font-weight:600">푸른식품</div><div style="font-size:12px;color:#6e6e73">식품 · 담당 박지훈</div><div style="font-size:13px">₩5,000,000</div></div>
+        <div class="card"><div style="font-size:15px;font-weight:600">미래교육</div><div style="font-size:12px;color:#6e6e73">교육 · 담당 이서연</div><div style="font-size:13px">₩7,000,000</div></div>
+        <button type="button" style="height:36px;border:0;background:transparent;text-align:left;font:inherit;font-size:13px;color:#6e6e73">+ 새 항목</button>
+      </section>
+      <section aria-label="상담" style="flex:0 0 260px;background:#f5f5f7;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;align-items:center;gap:8px;font-size:13px"><span class="chip" style="background:#e3edf8;color:#004f9e;font-weight:600">상담</span><span style="color:#6e6e73">2</span><span style="flex:1"></span><span style="color:#6e6e73">₩23,000,000</span></div>
+        <div class="card"><div style="font-size:15px;font-weight:600">새봄테크</div><div style="font-size:12px;color:#6e6e73">IT · 담당 김민준</div><div style="display:flex;gap:6px;align-items:center;font-size:13px">₩15,000,000<span style="flex:1"></span><span class="chip" style="background:#fdebd3;color:#8a4b00">할 일 1</span></div></div>
+        <div class="card" style="border:2px solid #0066cc;transform:rotate(-1.5deg)"><div style="font-size:15px;font-weight:600">다온물산</div><div style="font-size:12px;color:#6e6e73">유통 · 담당 박지훈</div><div style="font-size:13px">₩8,000,000</div><div style="font-size:11px;color:#0066cc">끌어서 ‘계약’으로 옮기는 중</div></div>
+      </section>
+      <section aria-label="계약" style="flex:0 0 260px;background:#f5f5f7;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;align-items:center;gap:8px;font-size:13px"><span class="chip" style="background:#e5f4e8;color:#1d6b33;font-weight:600">계약</span><span style="color:#6e6e73">1</span><span style="flex:1"></span><span style="color:#6e6e73">₩30,000,000</span></div>
+        <div class="card"><div style="font-size:15px;font-weight:600">한빛상사</div><div style="font-size:12px;color:#6e6e73">제조 · 담당 김민준</div><div style="display:flex;gap:6px;align-items:center;font-size:13px">₩30,000,000<span style="flex:1"></span><span class="chip" style="background:#fdebd3;color:#8a4b00">할 일 1</span></div></div>
+        <div style="height:72px;border:2px dashed #b7cfe9;border-radius:12px"></div>
+      </section>
+      <section aria-label="종료" style="flex:0 0 260px;background:#f5f5f7;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;align-items:center;gap:8px;font-size:13px"><span class="chip" style="background:#fde2e1;color:#a1261d;font-weight:600">종료</span><span style="color:#6e6e73">0</span><span style="flex:1"></span><span style="color:#6e6e73">₩0</span></div>
+        <div style="font-size:13px;color:#6e6e73;padding:8px 4px">카드가 없어요</div>
+      </section>
+    </div>
+    <p style="margin:16px 0 0;font-size:13px;color:#6e6e73">열 제목 옆 숫자는 카드 수와 예상 금액 합계예요. ‘할 일 1’은 할 일 DB와 연결된 관계형 롤업이에요.</p>
+  </main>
+</div>
+</div>
+</body>
+</html>
