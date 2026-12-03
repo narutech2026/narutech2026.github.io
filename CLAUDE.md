@@ -13,6 +13,8 @@
 
 Next.js(App Router, TypeScript) on Vercel · Supabase(Postgres, Auth, Realtime, RLS) · Resend + React Email · Tailwind.
 세부 라이브러리는 `docs/plan.md` 1장 표를 따른다.
+Next.js 16(Cache Components 켜짐)은 학습 데이터와 API가 다를 수 있으니 `AGENTS.md` 안내대로 `node_modules/next/dist/docs/`를 먼저 확인한다.
+계정·키·DNS 설정 절차는 `docs/setup.md`.
 
 ## 스킬·도구 사용 (설치 방법은 README.md)
 

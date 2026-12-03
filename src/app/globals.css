@@ -1,0 +1,109 @@
+@import "tailwindcss";
+@import "pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css";
+
+/*
+ * 디자인 토큰 (docs/plan.md 9장이 docs/DESIGN-apple.md보다 우선)
+ * 색은 CSS 변수로만 쓴다. 다크 모드는 MVP 제외지만 변수만 바꾸면 되도록 둔다.
+ */
+:root {
+  --ns-primary: #0066cc;
+  --ns-primary-hover: #004f9e;
+  --ns-primary-focus: #0071e3;
+  --ns-primary-subtle: #e3edf8;
+  --ns-ink: #1d1d1f;
+  --ns-ink-muted: #6e6e73;
+  --ns-canvas: #ffffff;
+  --ns-parchment: #f5f5f7;
+  --ns-parchment-hover: #e8e8ed;
+  --ns-hairline: #e0e0e0;
+  --ns-divider: #f0f0f0;
+
+  /* 선택 옵션 칩·칸반 열·차트 계열 (같은 순서로 사용) */
+  --ns-chip-gray: #ebebed;
+  --ns-chip-brown: #efe3d9;
+  --ns-chip-orange: #fbe4d0;
+  --ns-chip-yellow: #f9f0c8;
+  --ns-chip-green: #dcefdf;
+  --ns-chip-blue: #d9e8f8;
+  --ns-chip-purple: #e9e0f5;
+  --ns-chip-red: #f9dcdc;
+
+  /* 떠 있는 요소(드롭다운·모달·명령 팔레트)에만 쓰는 그림자 1종 */
+  --ns-shadow-float: 0 8px 28px rgba(0, 0, 0, 0.12);
+}
+
+@theme inline {
+  --color-primary: var(--ns-primary);
+  --color-primary-hover: var(--ns-primary-hover);
+  --color-primary-focus: var(--ns-primary-focus);
+  --color-primary-subtle: var(--ns-primary-subtle);
+  --color-ink: var(--ns-ink);
+  --color-ink-muted: var(--ns-ink-muted);
+  --color-canvas: var(--ns-canvas);
+  --color-parchment: var(--ns-parchment);
+  --color-parchment-hover: var(--ns-parchment-hover);
+  --color-hairline: var(--ns-hairline);
+  --color-divider: var(--ns-divider);
+  --color-chip-gray: var(--ns-chip-gray);
+  --color-chip-brown: var(--ns-chip-brown);
+  --color-chip-orange: var(--ns-chip-orange);
+  --color-chip-yellow: var(--ns-chip-yellow);
+  --color-chip-green: var(--ns-chip-green);
+  --color-chip-blue: var(--ns-chip-blue);
+  --color-chip-purple: var(--ns-chip-purple);
+  --color-chip-red: var(--ns-chip-red);
+
+  --font-sans: "Pretendard Variable", Pretendard, system-ui, -apple-system,
+    "Apple SD Gothic Neo", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-lg: 18px;
+  --radius-pill: 9999px;
+
+  --shadow-float: var(--ns-shadow-float);
+
+  /* 글자 크기: 페이지 제목 34 / 본문 17 / UI 14 / 보조 12 */
+  --text-title: 34px;
+  --text-title--line-height: 1.2;
+  --text-title--letter-spacing: -0.01em;
+  --text-body: 17px;
+  --text-body--line-height: 1.47;
+  --text-ui: 14px;
+  --text-ui--line-height: 1.43;
+  --text-caption: 12px;
+  --text-caption--line-height: 1.33;
+
+  /* 간격 단위 4, 8, 12, 17, 24, 32, 48 */
+  --spacing-ns-1: 4px;
+  --spacing-ns-2: 8px;
+  --spacing-ns-3: 12px;
+  --spacing-ns-4: 17px;
+  --spacing-ns-5: 24px;
+  --spacing-ns-6: 32px;
+  --spacing-ns-7: 48px;
+}
+
+html,
+body {
+  background: var(--ns-canvas);
+  color: var(--ns-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ns-primary-focus);
+  outline-offset: 2px;
+}
+
+/* iOS 자동 확대 방지: 모바일 입력 글자 16px 이상 */
+@media (max-width: 767px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px;
+  }
+}

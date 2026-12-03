@@ -1,0 +1,27 @@
+# GitHub Pages(Jekyll) 설정
+# 이 저장소의 main 브랜치는 회사 홈페이지(narutech.co.kr: index.html, CNAME, logo-square.jpg)를
+# GitHub Pages로 배포한다. 나루스페이스 앱 코드와 사내 문서가 홈페이지에 공개되지 않도록
+# 홈페이지 파일 외에는 모두 제외한다. (나루스페이스 앱은 Vercel로 따로 배포)
+exclude:
+  - README.md
+  - CLAUDE.md
+  - AGENTS.md
+  - docs/
+  - src/
+  - public/
+  - e2e/
+  - scripts/
+  - supabase/
+  - .agents/
+  - .claude/
+  - .github/
+  - node_modules/
+  - package.json
+  - package-lock.json
+  - tsconfig.json
+  - next.config.ts
+  - eslint.config.mjs
+  - playwright.config.ts
+  - skills-lock.json
+  - vercel.json
+  - .env.example
